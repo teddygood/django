@@ -18,6 +18,13 @@ Final releases
 Below are release notes through Django |version| and its patch releases. Newer
 versions of the documentation contain the release notes for any later releases.
 
+6.2 release
+-----------
+.. toctree::
+   :maxdepth: 1
+
+   6.2
+
 .. _development_release_notes:
 
 6.0 release

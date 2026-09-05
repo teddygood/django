@@ -1,0 +1,14 @@
+==========================================
+Django 6.2 release notes - UNDER DEVELOPMENT
+==========================================
+
+What's new in Django 6.2
+=======================
+
+Minor features
+--------------
+
+:mod:`django.shortcuts`
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* The new :func:`django.shortcuts.make_toast` function returns ``'toast'``.
